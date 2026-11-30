@@ -36,7 +36,7 @@
     if (S.shaman) h.push('Shaman');
     return h;
   }
-  var must = function (f) { return D.must.indexOf(f) >= 0 || (f === 'HideAnything' && S.look.explore === 0); };
+  var must = function (f) { return D.must.indexOf(f) >= 0 || (f === 'HideAgain' && S.look.explore === 0); };
   var rowsOf = function (part) { return D.rows.filter(function (r) { return r.p === part; }); };
   var anyOn = function (part) { return rowsOf(part).some(function (r) { return must(r.f) || !S.off[r.f]; }); };
 
